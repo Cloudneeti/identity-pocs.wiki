@@ -1,5 +1,5 @@
 
-# 1	Scenario 2 : Application to Application Authentication
+# Scenario 2 : Application to Application Authentication
 ## 1.1	Functional 
 ### 1.1.1	First Application: 
 •	It should have a heading and title displaying Application 1
