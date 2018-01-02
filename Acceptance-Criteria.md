@@ -1,6 +1,3 @@
-### Scenario 1 : Acceptance Criteria
-
-
 
 # 1	Scenario 2 : Application to Application Authentication
 ## 1.1	Functional 
