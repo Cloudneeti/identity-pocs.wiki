@@ -10,6 +10,7 @@ Deploy web application
 * come back to web app then it should display name of the user, user principal name, Auth token name
 * On top it should should user name and sign out button
 * For non logged in page we should display text saying user has not not logged in 
+* Deployment should return output file with created user details
 ## Negative scenarios
 * Try connecting with live id should not work
 * another user with exp password or disabled user it should not work
