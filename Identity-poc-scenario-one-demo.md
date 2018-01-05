@@ -6,7 +6,7 @@
 1. Follow the below sequence and use the command given underneath to demonstrate scenarios.
    _(Please Note: The .\ScenarioOne.ps1 uses command from script .\ScenarioOne.ps1, hence, subscription id, tenant id and other details are already specified in command. in case to modify these values, please, open the .\ScenarioOne.ps1 script in editor and edit the required values)_
 
-## 4.  *Step 1: SiteAdmin deploys app version 1 (deploy time: 10-15 min)**
+## 4.  *Step 1: SiteAdmin deploys web application (deploy time: 10-15 min)**
 Run the following command specific to your environment.
 ```
 .\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
@@ -23,5 +23,7 @@ The above script with do the following
 - Prompt for the global AD administrator password, required to create service principals and test user credentials for the application to work
 - Resource groups deployed are
   - < prefix>-artifacts-rg
-  - < prefix>-workload-rg
+  - < prefix>-workload-rg  
+- You will find list of created users at following location "identity-pocs\Deployment\scripts\pshscripts\Users.txt" in file explorer.
+
 
