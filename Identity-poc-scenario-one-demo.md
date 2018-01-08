@@ -29,14 +29,22 @@ The above script with do the following
 ### Acceptance Test Criteria
 # 1.Positive test
    1.1 Verify application is working  : Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of created user from user.txt and you will see following UI with signed in user details
+
 ![User Details](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/UserDetails.png)
+
    1.2 Sign Out : Click on Sign out and you will be successfully signed out and application will again redirected to Microsoft sign in page
+
 ![sign out](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/Sign%20Out.png)
+
 # 2.Negative test
    2.1 User is not added in Azure active directory :  Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of user which is not added in active directory.
+
 ![User not added](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/User%20Notadded.png)
+
 You should see error message.
+
    2.2 User is disabled in active directory : Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of disabled user from user.txt.
+
 ![Disable user](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/DisbaledUser.png)
 
 You should see error message i.e. "Your account has been locked.Contact your support person to unlock it,then try again"
