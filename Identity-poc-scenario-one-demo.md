@@ -26,4 +26,6 @@ The above script with do the following
   - < prefix>-workload-rg  
 - You will find list of created users at following location "identity-pocs\Deployment\scripts\pshscripts\Users.txt" in file explorer.
 
+### Acceptance Test Criteria
+
 
