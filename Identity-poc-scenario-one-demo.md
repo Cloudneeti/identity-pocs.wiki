@@ -27,5 +27,6 @@ The above script with do the following
 - You will find list of created users at following location "identity-pocs\Deployment\scripts\pshscripts\Users.txt" in file explorer.
 
 ### Acceptance Test Criteria
-
+1. Functional Acceptance Criteria : 
+   1.1 Verify application is working  : Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of created user from user.txt and you will see following UI with signed in user details
 
