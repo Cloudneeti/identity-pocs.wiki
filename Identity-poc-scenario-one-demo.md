@@ -37,7 +37,7 @@ The above script with do the following
 ![sign out](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/Sign%20Out.png)
 
 # 2.Negative test
-   2.1 User is not added in Azure active directory :  Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of user which is not added in active directory.
+   2.1 User is not added to Azure active directory :  Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of user which is not added in active directory.
 
 ![User not added](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/User%20Notadded.png)
 
