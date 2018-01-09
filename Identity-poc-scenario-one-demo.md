@@ -49,7 +49,8 @@ The above script will do the following
 - Resource groups deployed are
   - < prefix>-artifacts-rg
   - < prefix>-workload-rg  
-- You will find list of created users at following location "identity-pocs\Deployment\scripts\pshscripts\users.txt" in file explorer.
+- You will find list of created users at following location  
+"identity-pocs\Deployment\scripts\pshscripts\users.txt" in file explorer.
 
 #### Verification steps 
 ##### 1. Positive scenario
