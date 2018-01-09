@@ -10,8 +10,8 @@ e. Clear Deployment - WIP
 
 ## How to Guide - Demonstrating Identity POC One 
 ### a. Objective of the POC  
-     Proof for an Azure PaaS Deployment Architecture
-     Provide a NBME employee to login to Active directory for NBME’s Azure adoption
+     NBME user should be able to login to an Azure Web App Using their Azure AD Credentials
+
 
 ### b. Prerequisites 
 1. Access to codebase (download the code base)
