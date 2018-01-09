@@ -5,7 +5,7 @@
 a. Objective of the POC  
 b. Prerequisites  
 c. Deployment Steps   
-d. Demo Scenarios - Site admin deploys web application 
+d. Demo Scenarios - Site admin deploys web application  
 e. Clear Deployment - WIP                               
 
 ## How to Guide - Demonstrating Identity POC One 
