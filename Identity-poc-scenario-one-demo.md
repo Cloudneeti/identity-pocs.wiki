@@ -8,7 +8,7 @@ c. Deployment Steps
 d. Demo Scenarios - Site admin deploys web application 
 e. Clear Deployment - WIP                               
 
-## How to Guide - Demonstrating Zero Downtime 
+## How to Guide - Demonstrating Identity POC One 
 ### a. Objective of the POC  
      Proof for an Azure PaaS Deployment Architecture
      Provide a NBME employee to login to Active directory for NBME’s Azure adoption
@@ -53,7 +53,7 @@ The above script with do the following
 - You will find list of created users at following location "identity-pocs\Deployment\scripts\pshscripts\Users.txt" in file explorer.
 
 #### Verification steps 
-# 1.Positive scenario
+##### 1.Positive scenario
    1.1 Verify application is working  : Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of created user from user.txt and you will see following UI with signed in user details
 
 ![User Details](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/UserDetails.png)
@@ -62,7 +62,7 @@ The above script with do the following
 
 ![sign out](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/Sign%20Out.png)
 
-# 2.Negative scenario
+##### 2.Negative scenario
    2.1 User is not added to Azure active directory :  Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of user which is not added in active directory.
 
 ![User not added](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/User%20Notadded.png)
