@@ -29,9 +29,8 @@ e. Clear Deployment - WIP
 
 2. Go to deployment folder "identity-pocs\Deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
 1. Follow the below sequence and use the command given underneath to demonstrate scenarios.
-   _(Please Note: The .\ScenarioOne.ps1 uses command from script .\ScenarioOne.ps1, hence, subscription id, tenant id and other details are already specified in command. in case to modify these values, please, open the .\ScenarioOne.ps1 script in editor and edit the required values)_
 
-### d. Demo Scenarios - Site admin deploys web application (deploy time: 10-15 min)
+### d. Demo Scenarios - global admin deploys web application (deploy time: 10-15 min)
 
 Run the following command specific to your environment.
 ```
@@ -44,17 +43,17 @@ Run the following command specific to your environment.
                   -location 'eastus' `
 
 ```
-The above script with do the following
+The above script will do the following
 - Install relevant powershell modules
 - Prompt for the global AD administrator password, required to create service principals and test user credentials for the application to work
 - Resource groups deployed are
   - < prefix>-artifacts-rg
   - < prefix>-workload-rg  
-- You will find list of created users at following location "identity-pocs\Deployment\scripts\pshscripts\Users.txt" in file explorer.
+- You will find list of created users at following location "identity-pocs\Deployment\scripts\pshscripts\users.txt" in file explorer.
 
 #### Verification steps 
 ##### 1. Positive scenario
-   1.1 Verify application is working  : Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of created user from user.txt and you will see following UI with signed in user details
+   1.1 Verify application is working  : Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of created user from users.txt and you will see following UI with signed in user details
 
 ![User Details](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/UserDetails.png)
 
@@ -74,9 +73,3 @@ The above script with do the following
 ![Disable user](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/DisbaledUser.png)
 
 * You should see error message i.e. "Your account has been locked.Contact your support person to unlock it,then try again"
-  
-
-  
-
-
-
