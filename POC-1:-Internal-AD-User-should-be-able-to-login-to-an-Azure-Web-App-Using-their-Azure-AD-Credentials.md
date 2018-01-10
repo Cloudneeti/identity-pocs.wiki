@@ -17,7 +17,7 @@ e. Clear Deployment - WIP
 1. Access to codebase (download the code base)
 2. Azure tenant id and tenant domain name
 3. Azure subscription
-4. Access to subscription as global admin  and password
+4. Global admin  username and password
 5. It allows only work id - AD accounts. The id should be GlobalAdmin at AD level and have Owner acess at subscription level.
 6. It does not support non work id (gmail.com etc ) and live id. 
 
