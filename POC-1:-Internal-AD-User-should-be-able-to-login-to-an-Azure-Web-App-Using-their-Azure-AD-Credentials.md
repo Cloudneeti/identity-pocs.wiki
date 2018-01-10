@@ -31,7 +31,7 @@ e. Clear Deployment - WIP
 2. Go to deployment folder "identity-pocs\Deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
 1. Follow the below sequence and use the command given underneath to demonstrate scenarios.
 
-### d. Demo Scenarios - global admin deploys web application (deploy time: 10-15 min)
+### d. Demo Scenarios - global admin deploys web application (deploy time: 15-20 min)
 
 Run the following command specific to your environment.
 ```
