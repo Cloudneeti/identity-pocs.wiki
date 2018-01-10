@@ -46,7 +46,7 @@ Run the following command specific to your environment.
 ```
 The above script will do the following
 - Install relevant powershell modules
-- Prompt for the global AD administrator password, required to create service principals and test user credentials for the application to work
+- Prompt for the global AD administrator password, required to create service principals and test users credentials for the application to test
 - Resource groups deployed are
   - < prefix>-artifacts-rg
   - < prefix>-workload-rg  
