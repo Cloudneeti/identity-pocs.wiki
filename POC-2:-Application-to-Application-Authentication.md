@@ -6,20 +6,17 @@ a. Objective of the POC
 b. Prerequisites  
 c. Deployment Steps   
 d. Demo Scenarios - Global admin deploys web application  
-e. Clear Deployment -                                
+e. Clear Deployment                               
 
 ## How to Guide - Demonstrating Identity POC One 
 ### a. Objective of the POC  
-     Demonstrating application to Application Authentication using their Azure AD Credentials
-
-
+     Demonstrating application to Application Authentication 
 ### b. Prerequisites 
 1. Access to codebase (download the code base)
 2. Azure tenant id and tenant domain name
 3. Azure subscription
 4. Global admin  username and password
-5. 
-
+5. It allows only work id - AD accounts. Id should be global admin of Azure Active Directory and Owner of subscription. (Global AD user should be granted Owner access to the Azure Subscription. Left Navigation Bar-> Subscriptions -> Select subscription -> Access Control (IAM) -> + Add )
 
 ### c. Deployment Steps
 
@@ -34,7 +31,7 @@ e. Clear Deployment -
 
 Run the following command specific to your environment.
 ```
-.\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
+.\ScenarioTwo.ps1 -deploymentPrefix 'prefix' `
                   -globalAdminUsername '{global admin username to access tenant domain}' `
                   -tenantId '{active directory tenant id}' `
                   -subscriptionId '{subscription id}' `
@@ -45,7 +42,7 @@ Run the following command specific to your environment.
 ```
 The above script will do the following
 - Install relevant powershell modules
-- Prompt for the global AD administrator password, required to create test users for the application testing
+- Prompt for the global AD administrator password
 - Resource groups deployed are
   - < prefix>-artifacts-rg
   - < prefix>-workload-rg  
@@ -53,17 +50,5 @@ The above script will do the following
 
 #### Verification steps 
 ##### 1. Positive scenario
-   1.1 Verify application is working  : Go to {prefix}-identity-webapp and browse endpoint url of Student URL as shown below. You will see Microsoft login page. Enter valid credentials for Student Web application. This will redirect to WebFred web application (web app2) as shown in next screen shot.
 
-![User Details](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/UserDetails.png)
-
-   1.2 Sign Out : Click on Sign out and you will be successfully signed out and application will again redirected to Microsoft sign in page
-
-![sign out](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/Sign%20Out.png)
-
-##### 2. Negative scenario
-   2.1 User tries to login to WebFred web application (web app2) directly, it will show "Unauthorised Access" as shown below
-* Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of user which is not added in active directory.
-
-![User not added](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/User%20Notadded.png)
 
