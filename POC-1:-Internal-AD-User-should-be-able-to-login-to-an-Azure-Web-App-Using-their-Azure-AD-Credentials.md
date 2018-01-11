@@ -52,7 +52,8 @@ The above script will do the following
   - < prefix>-workload-rg  
 - You will find list of created users at following location  
 "identity-pocs\Deployment\output\users.txt" in file explorer.
-2.  In azure portal navigate to Azure Active Directory->App registration-><prefix> Identity Web Application->Required Permissions and click on Grant Permission and click on Yes to provide admin consent to read sign in user profile.
+2.  In azure portal navigate to Azure Active Directory->App registration-><prefix> Identity Web Application->Required Permissions and click on Grant Permission and click on Yes to provide admin consent to read sign in user profile.  
+![Grant Permission](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/GrantPermssion.png)
 
 #### Verification steps 
 ##### 1. Positive scenario
