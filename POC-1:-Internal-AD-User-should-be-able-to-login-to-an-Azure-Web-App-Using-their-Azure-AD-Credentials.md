@@ -73,10 +73,11 @@ The above script will do the following
 
 ![Disable user](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/DisbaledUser.png)
 
-* You should see error message i.e. "Your account has been locked.Contact your support person to unlock it,then try again"
-### e.: Clear Deployment 
+* You should see error message i.e. "Your account has been locked.Contact your support person to unlock it,then try again"   
+### e.: Clear Deployment   
 
 Run following command to clear all the resources deployed during the demo.
+
 ```
 .\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
                   -globalAdminUsername '{global admin username to access tenant domain}' `
@@ -85,7 +86,6 @@ Run following command to clear all the resources deployed during the demo.
                   -tenantDomain '{tenant domain name}' `
                   -clearDeployment 
 ```
-
 Verification steps -
 1. Login to Azure Portal / Subscription
 2. Check if all the ResourceGroup with deploymentPrefix is cleared.
