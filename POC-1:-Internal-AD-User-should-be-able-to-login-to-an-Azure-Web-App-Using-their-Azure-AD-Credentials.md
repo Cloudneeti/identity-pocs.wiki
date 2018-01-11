@@ -17,8 +17,7 @@ e. Clear Deployment
 2. Azure tenant id and tenant domain name
 3. Azure subscription
 4. Global admin  username and password
-5. It allows only work id - AD accounts. The id should be GlobalAdmin at AD level and have Owner acess at subscription level.
-6. It does not support non work id (gmail.com etc ) and live id. 
+5. It allows only work id - AD accounts. The access to subscription as Azure Active Directory global admin and Owner at subscription level. (Global AD user should be granted Owner access to the Azure Subscription. Left Navigation Bar > Subscriptions > Select subscription > Access Control (IAM) > + Add )
 
 
 ### c. Deployment Steps
