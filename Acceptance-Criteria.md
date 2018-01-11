@@ -19,10 +19,11 @@ Deploy web application
 # Scenario 2 : Application to Application Authentication
 ## 1.1	Functional 
 ### 1.1.1	First Application: 
-•	It should have a heading and title displaying Application 1
-•	There should be a comment besides link ‘by clicking this link you will be navigating to application 2 and sending preauthorised token to application 2’
-•	When the page loads it should go authenticate against AD application and get the bearer token
-•	UX Design: It should have a link to the second application. When you click that link you should be sending bearer token to the second application for Authentication
+* It should have a heading and title displaying Application 1  
+* There should be a comment besides link ‘by clicking this link you will be navigating to application 2 and sending preauthorised token to application 2  
+* When the page loads it should go authenticate against AD application and get the bearer token  
+* UX Design: It should have a link to the second application. When you click that link you should be sending bearer token to the second application for Authentication  
+
 ### 1.1.2	Second Application 	
 - It should have a heading and title displaying Application 2 
 - It should validate following scenarios  
