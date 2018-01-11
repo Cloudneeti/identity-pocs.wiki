@@ -1,4 +1,4 @@
-## Work in Progress - How to Guide - Demonstrating Identity POC-2: Application to Application Authentication
+## Work in Progress - Demonstrating Application to Application Authentication
 
 ## Table of Contents
 
@@ -10,7 +10,7 @@ e. Clear Deployment -
 
 ## How to Guide - Demonstrating Identity POC One 
 ### a. Objective of the POC  
-     NBME user should be able to login to an Azure Web App Using their Azure AD Credentials
+     Demonstrating application to Application Authentication using their Azure AD Credentials
 
 
 ### b. Prerequisites 
@@ -18,8 +18,7 @@ e. Clear Deployment -
 2. Azure tenant id and tenant domain name
 3. Azure subscription
 4. Global admin  username and password
-5. It allows only work id - AD accounts. The id should be GlobalAdmin at AD level and have Owner acess at subscription level.
-6. It does not support non work id (gmail.com etc ) and live id. 
+5. 
 
 
 ### c. Deployment Steps
@@ -50,8 +49,7 @@ The above script will do the following
 - Resource groups deployed are
   - < prefix>-artifacts-rg
   - < prefix>-workload-rg  
-- You will find list of created users at following location  
-"identity-pocs\Deployment\scripts\pshscripts\users.txt" in file explorer.
+
 
 #### Verification steps 
 ##### 1. Positive scenario
