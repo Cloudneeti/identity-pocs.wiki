@@ -50,5 +50,14 @@ The above script will do the following
 
 #### Verification steps 
 ##### 1. Positive scenario
-
-
+-   1.1 Verify application is working  : Go to {prefix}-identity-webapp and browse endpoint url of Student URL as shown below. You will see Microsoft login page. Enter valid credentials for Student Web application. This will redirect to WebFred web application (web app2) as shown in next screen shot.
+-
+- 
+-
+-   1.2 Sign Out : Click on Sign out and you will be successfully signed out and application will again redirected to Microsoft sign in page
+-
+- 
+-
+-##### 2. Negative scenario
+-   2.1 User tries to login to WebFred web application (web app2) directly, it will show "Unauthorised Access" as shown below
+-* Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of user which is not added in active directory.
