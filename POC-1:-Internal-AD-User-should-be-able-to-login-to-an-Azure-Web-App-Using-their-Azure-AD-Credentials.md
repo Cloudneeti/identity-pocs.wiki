@@ -34,8 +34,7 @@ e. Clear Deployment - WIP
 ### d. Demo Scenarios - global admin deploys web application (deploy time: 15-20 min)
 
 Run the following command specific to your environment.
-```
-.\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
+```.\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
                   -globalAdminUsername '{global admin username to access tenant domain}' `
                   -tenantId '{active directory tenant id}' `
                   -subscriptionId '{subscription id}' `
@@ -75,3 +74,19 @@ The above script will do the following
 ![Disable user](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/DisbaledUser.png)
 
 * You should see error message i.e. "Your account has been locked.Contact your support person to unlock it,then try again"
+### e.: Clear Deployment 
+
+Run following command to clear all the resources deployed during the demo.
+```
+.\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
+                  -globalAdminUsername '{global admin username to access tenant domain}' `
+                  -tenantId '{active directory tenant id}' `
+                  -subscriptionId '{subscription id}' `
+                  -tenantDomain '{tenant domain name}' `
+                  -clearDeployment 
+```
+
+Verification steps -
+1. Login to Azure Portal / Subscription
+2. Check if all the ResourceGroup with deploymentPrefix is cleared.
+
