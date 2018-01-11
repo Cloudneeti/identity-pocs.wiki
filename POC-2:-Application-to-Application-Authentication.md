@@ -38,6 +38,7 @@ git clone -b develop https://github.com/AvyanConsultingCorp/identity-pocs
 
 Run the following command specific to your environment.
 ```
+cd .\identity-pocs\Deployment\
 .\ScenarioTwo.ps1 -deploymentPrefix 'prefix' `
                   -globalAdminUsername '{global admin username to access tenant domain}' `
                   -tenantId '{active directory tenant id}' `
