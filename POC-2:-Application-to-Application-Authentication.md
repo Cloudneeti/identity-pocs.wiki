@@ -53,7 +53,7 @@ The above script will do the following
 
 #### Verification steps 
 ##### 1. Positive scenario
-   1.1 Verify application is working  : Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of created user from users.txt and you will see following UI with signed in user details
+   1.1 Verify application is working  : Go to {prefix}-identity-webapp and browse endpoint url of Student URL as shown below. You will see Microsoft login page. Enter valid credentials for Student Web application. This will redirect to WebFred web application (web app2) as shown in next screen shot.
 
 ![User Details](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/UserDetails.png)
 
@@ -62,9 +62,8 @@ The above script will do the following
 ![sign out](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/Sign%20Out.png)
 
 ##### 2. Negative scenario
-   2.1 User is not added to Azure active directory :  Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of user which is not added in active directory.
+   2.1 User tries to login to WebFred web application (web app2) directly, it will show "Unauthorised Access" as shown below
+* Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of user which is not added in active directory.
 
 ![User not added](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/User%20Notadded.png)
-
-* You should see error message.
 
