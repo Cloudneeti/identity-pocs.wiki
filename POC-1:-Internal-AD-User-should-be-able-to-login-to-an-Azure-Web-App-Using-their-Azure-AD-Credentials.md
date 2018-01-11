@@ -32,6 +32,7 @@ e. Clear Deployment
 
 ### d. Demo Scenarios - global admin deploys web application (deploy time: 15-20 min)
 
+
 Run the following command specific to your environment.
 ```.\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
                   -globalAdminUsername '{global admin username to access tenant domain}' `
@@ -41,7 +42,6 @@ Run the following command specific to your environment.
                   -deploymentPassword '{alphanumeric password}' `
                   -location 'eastus' `
 
-```
 The above script will do the following
 - Install relevant powershell modules
 - Prompt for the global AD administrator password, required to create test users for the application testing
