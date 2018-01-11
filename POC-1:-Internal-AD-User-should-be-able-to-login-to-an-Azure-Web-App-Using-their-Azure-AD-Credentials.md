@@ -26,6 +26,7 @@ If you are running from Azure CloudShell
 ```
 cd $HOME\Downloads
 mkdir POC1
+cd POC1
 ```
 
 1. Clone the develop branch of [identity-pocs](https://github.com/AvyanConsultingCorp/identity-pocs) repository using following command.
