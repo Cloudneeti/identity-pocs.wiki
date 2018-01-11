@@ -6,8 +6,7 @@ a. Objective of the POC
 b. Prerequisites  
 c. Deployment Steps   
 d. Demo Scenarios - Global admin deploys web application  
-e. Clear Deployment - WIP                               
-
+e. Clear Deployment 
 ## How to Guide - Demonstrating Identity POC One 
 ### a. Objective of the POC  
      NBME user should be able to login to an Azure Web App Using their Azure AD Credentials
