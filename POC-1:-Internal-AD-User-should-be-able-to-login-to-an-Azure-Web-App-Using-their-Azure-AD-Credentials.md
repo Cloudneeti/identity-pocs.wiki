@@ -33,7 +33,7 @@ e. Clear Deployment
 ### d. Demo Scenarios - global admin deploys web application (deploy time: 15-20 min)
 
 
-Run the following command specific to your environment.
+1. Run the following command specific to your environment.
 ```
 .\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
                   -globalAdminUsername '{global admin username to access tenant domain}' `
@@ -52,11 +52,12 @@ The above script will do the following
   - < prefix>-workload-rg  
 - You will find list of created users at following location  
 "identity-pocs\Deployment\output\users.txt" in file explorer.
+2.  In azure portal navigate to Azure Active Directory->App registration-><prefix> Identity Web Application->Required Permissions and click on Grant Permission and click on Yes to provide admin consent to read sign in user profile.
 
 #### Verification steps 
 ##### 1. Positive scenario
    1.1 Verify application is working  : 
-* In azure portal navigate to the < prefix>-workload-rg-->< prefix>-identity-webapp --> and click on URL field as as shown below. It will navigate to Microsoft login page. Enter credentials of created user from 'users.txt' and you will see following UI with signed in user details
+* In azure portal navigate to the <prefix>-workload-rg-->< prefix>-identity-webapp --> and click on URL field as as shown below. It will navigate to Microsoft login page. Enter credentials of created user from 'users.txt' and you will see following UI with signed in user details
 
 ![User Details](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/webapp1_URL.png)
 
