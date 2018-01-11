@@ -55,7 +55,11 @@ The above script will do the following
 
 #### Verification steps 
 ##### 1. Positive scenario
-   1.1 Verify application is working  : Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of created user from users.txt and you will see following UI with signed in user details
+   1.1 Verify application is working  : 
+* In azure portal navigate to the < prefix>-workload-rg-->< prefix>-identity-webapp --> and click on URL field as as shown below. It will navigate to Microsoft login page. Enter credentials of created user from 'users.txt' and you will see following UI with signed in user details
+
+![User Details](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/webapp1_URL.png)
+
 
 ![User Details](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/UserDetails.png)
 
