@@ -34,13 +34,15 @@ e. Clear Deployment
 
 
 Run the following command specific to your environment.
-```.\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
+```
+.\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
                   -globalAdminUsername '{global admin username to access tenant domain}' `
                   -tenantId '{active directory tenant id}' `
                   -subscriptionId '{subscription id}' `
                   -tenantDomain '{tenant domain name}' `
                   -deploymentPassword '{alphanumeric password}' `
                   -location 'eastus' `
+```
 
 The above script will do the following
 - Install relevant powershell modules
