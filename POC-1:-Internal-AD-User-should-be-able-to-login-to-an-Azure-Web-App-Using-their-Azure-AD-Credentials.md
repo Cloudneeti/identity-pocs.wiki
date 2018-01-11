@@ -49,7 +49,7 @@ The above script will do the following
   - < prefix>-artifacts-rg
   - < prefix>-workload-rg  
 - You will find list of created users at following location  
-"identity-pocs\Deployment\scripts\pshscripts\users.txt" in file explorer.
+"identity-pocs\Deployment\output\users.txt" in file explorer.
 
 #### Verification steps 
 ##### 1. Positive scenario
