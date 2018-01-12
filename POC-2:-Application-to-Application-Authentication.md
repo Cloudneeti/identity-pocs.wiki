@@ -59,7 +59,7 @@ The above script will do the following
   - < prefix>-artifacts-rg
   - < prefix>-workload-rg  
 
-Login to azure portal using admin account and add "read directory data" permission as follows.
+Login to azure portal using admin account, go to Azure Active Directory then "App Registration", find the Azure AD Application Registration with name "{prefix} student identity application". Go to "required permission" section, add "read directory data" permission as follows.
 
 ![app permissions](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/app_permission.png)
 
