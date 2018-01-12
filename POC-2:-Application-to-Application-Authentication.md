@@ -62,7 +62,9 @@ The above script will do the following
 
 #### Verification steps 
 ##### 1. Positive scenario
--   1.1 Verify application is working  : Go to {prefix}-student-identity-webapp and browse endpoint url of Student URL as shown below. You will see Microsoft login page. Enter valid credentials for Student Web application. This will redirect to Student web application (web app) as shown in next screen shot.
+-   1.1 Verify application is working  : Go to {prefix}-student-identity-webapp and browse endpoint url of Student URL as shown below. You will see Microsoft login page. 
+
+        - Enter the user credentials for Student Web application from file (deployment/output/usersScenarioTwo.txt). This will redirect to Student web application (web app) as shown in next screen shot.
 
 ![student portal](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/student_portal.png)
 
