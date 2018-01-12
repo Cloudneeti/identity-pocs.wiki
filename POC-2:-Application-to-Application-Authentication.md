@@ -72,4 +72,5 @@ The above script will do the following
 
 ##### 2. Negative scenario
 -   2.1 User tries to login to WebFred web application (web app2) directly, it will show "Unauthorised Access" as shown below
--* Go to {prefix}-identity-webapp and browse endpoint url. you will see Microsoft login page. Enter credentials of user which is not added in active directory.
+    - Get Web Fred url from azure portal as shown below.
+![web fred url](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/webapp1_URL.png)
