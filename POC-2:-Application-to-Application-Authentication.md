@@ -71,7 +71,7 @@ This will redirect to Student web application (web app) as shown in next screen 
 
 ![student portal](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/student_portal.png)
 
--   1.2 Sign Out : Click on "Go to Exam Portal" button and you will be navigated to "Web Fred" exam portal as below.
+-   1.2 Click on "Go to Exam Portal" button and you will be navigated to "WebFred" exam portal as below.
 
 ![web fred portal](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/webfred_portal.png)
 
