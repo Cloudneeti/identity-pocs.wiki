@@ -8,9 +8,9 @@ c. Deployment Steps
 d. Demo Scenarios - Global admin deploys web application  
 e. Clear Deployment                               
 
-## How to Guide - Demonstrating Identity POC One 
+## How to Guide - Demonstrating Identity POC Two
 ### a. Objective of the POC  
-     Demonstrating application to Application Authentication 
+     Demonstrating Application to Application Authentication 
 ### b. Prerequisites 
 1. Download and install [Git](https://git-scm.com/downloads) to use git as source version control.
 2. Azure tenant id and tenant domain name
@@ -28,7 +28,7 @@ cd POC2
 ```
 1. Clone the develop branch of [identity-pocs](https://github.com/AvyanConsultingCorp/identity-pocs) repository using following command.
 ```
-git clone -b develop https://github.com/AvyanConsultingCorp/identity-pocs
+git clone https://github.com/AvyanConsultingCorp/identity-pocs
 ```
 
 2. Go to deployment folder "identity-pocs\Deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
