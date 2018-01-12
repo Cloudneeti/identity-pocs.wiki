@@ -12,7 +12,7 @@ e. Clear Deployment
 ### a. Objective of the POC  
      Demonstrating application to Application Authentication 
 ### b. Prerequisites 
-1. Access to codebase (download the code base)
+1. Download and install [https://git-scm.com/downloads](Git) to use git as source version control.
 2. Azure tenant id and tenant domain name
 3. Azure subscription
 4. Global admin  username and password
