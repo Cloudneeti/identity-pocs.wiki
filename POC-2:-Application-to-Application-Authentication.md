@@ -60,11 +60,12 @@ The above script will do the following
   - < prefix>-workload-rg  
 
 Login to azure portal using admin account and add "read directory data" permission as follows.
+
 ![app permissions](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/app_permission.png)
 
 Grant permission
-![grant permission](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/app_grant.png)
 
+![grant permission](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/app_grant.png)
 
 #### Verification steps 
 ##### 1. Positive scenario
