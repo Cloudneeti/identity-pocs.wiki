@@ -13,7 +13,7 @@ e. Clear Deployment
 
 
 ### b. Prerequisites 
-1. Download and install [https://git-scm.com/downloads](Git) to use git as source version control.
+1. Download and install [Git](https://git-scm.com/downloads) to use git as source version control.
 2. Azure tenant id and tenant domain name
 3. Azure subscription
 4. Global admin  username and password
