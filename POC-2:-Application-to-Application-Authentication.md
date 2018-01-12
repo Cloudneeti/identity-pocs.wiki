@@ -36,9 +36,15 @@ git clone -b develop https://github.com/AvyanConsultingCorp/identity-pocs
 
 ### d. Demo Scenarios - global admin deploys web application (deploy time: 15-20 min)
 
-Run the following command specific to your environment.
+Run the following command to install required modules .
 ```
 cd .\identity-pocs\Deployment\
+
+.\ScenarioTwo.ps1 -installModules
+```
+Run the following command specific to your environment.
+```
+
 .\ScenarioTwo.ps1 -deploymentPrefix 'prefix' `
                   -globalAdminUsername '{global admin username to access tenant domain}' `
                   -tenantId '{active directory tenant id}' `
