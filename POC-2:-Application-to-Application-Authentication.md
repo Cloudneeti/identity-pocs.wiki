@@ -38,8 +38,6 @@ git clone -b develop https://github.com/AvyanConsultingCorp/identity-pocs
 
 Run the following command to install required modules .
 ```
-cd .\identity-pocs\Deployment\
-
 .\ScenarioTwo.ps1 -installModules
 ```
 Run the following command specific to your environment.
