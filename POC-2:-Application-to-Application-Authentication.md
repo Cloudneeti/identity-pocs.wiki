@@ -93,3 +93,21 @@ This will redirect to Student web application (web app) as shown in next screen 
 
     - You will see unauthorized page as below.
 ![web fred access error](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/webfred_access_error.png)
+
+
+### e. Clear Deployment   
+
+Run following command to clear all the resources deployed during the demo.
+
+```
+.\ScenarioTwo.ps1 -deploymentPrefix 'prefix' `
+                  -globalAdminUsername '{global admin username to access tenant domain}' `
+                  -tenantId '{active directory tenant id}' `
+                  -subscriptionId '{subscription id}' `
+                  -tenantDomain '{tenant domain name}' `
+                  -clearDeployment 
+```
+Verification steps -
+1. Login to Azure Portal / Subscription
+2. Check if all the ResourceGroup with deploymentPrefix is cleared.
+
