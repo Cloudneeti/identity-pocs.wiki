@@ -39,10 +39,12 @@ git clone -b develop https://github.com/AvyanConsultingCorp/identity-pocs
 ### d. Demo Scenarios - global admin deploys web application (deploy time: 15-20 min)
 
 
-1. Run the following command specific to your environment.
+1. Run the following command to install required modules .
 ```
-cd .\identity-pocs\Deployment\
-
+.\ScenarioTwo.ps1 -installModules
+```
+2. Run the following command specific to your environment.
+```
 .\ScenarioOne.ps1 -deploymentPrefix 'prefix' `
                   -globalAdminUsername '{global admin username to access tenant domain}' `
                   -tenantId '{active directory tenant id}' `
@@ -60,7 +62,7 @@ The above script will do the following
   - < prefix>-workload-rg  
 - You will find list of created users at following location  
 "identity-pocs\Deployment\output\users.txt" in file explorer.
-2.  In azure portal navigate to Azure Active Directory->App registration-><prefix> Identity Web Application->Required Permissions and click on Grant Permission and click on Yes to provide admin consent to read sign in user profile.  
+3.  In azure portal navigate to Azure Active Directory->App registration-><prefix> Identity Web Application->Required Permissions and click on Grant Permission and click on Yes to provide admin consent to read sign in user profile.  
 ![Grant Permission](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/GrantPermssion.png)
 
 #### Verification steps 
