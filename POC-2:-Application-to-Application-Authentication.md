@@ -62,7 +62,11 @@ The above script will do the following
 
 #### Verification steps 
 ##### 1. Positive scenario
--   1.1 Verify application is working  : Go to {prefix}-student-identity-webapp and browse endpoint url of Student URL as shown below. You will see Microsoft login page. 
+-   1.1 Verify application is working  : Go to azure portal and browse endpoint url of Student URL as shown below.
+
+![student portal url](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/student_url.png) 
+
+You will see Microsoft login page. 
 
 ![ms login](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/ms_login.png)
       
