@@ -23,12 +23,10 @@ e. Clear Deployment
 If you are running from Azure CloudShell
 ```
 cd $HOME\Downloads
-mkdir POC2
-cd POC2
 ```
 1. Clone the develop branch of [identity-pocs](https://github.com/AvyanConsultingCorp/identity-pocs) repository using following command.
 ```
-git clone https://github.com/AvyanConsultingCorp/identity-pocs
+git clone -b develop https://github.com/AvyanConsultingCorp/identity-pocs
 ```
 
 2. Go to deployment folder "identity-pocs\Deployment" in file explorer. Click on File Menu and select option "open windows powershell as administrator"
@@ -38,6 +36,7 @@ git clone https://github.com/AvyanConsultingCorp/identity-pocs
 
 Run the following command to install required modules .
 ```
+cd .\identity-pocs\Deployment\
 .\ScenarioTwo.ps1 -installModules
 ```
 Run the following command specific to your environment.
