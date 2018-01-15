@@ -61,7 +61,7 @@ The above script will do the following
   - < prefix>-artifacts-rg
   - < prefix>-workload-rg  
 - You will find list of created users at following location  
-"identity-pocs\Deployment\output\usersScenarioOne.txt" in file explorer.
+"identity-pocs\Deployment\output\users.txt" in file explorer.
 3.  In azure portal navigate to Azure Active Directory->App registration-><prefix> Identity Web Application->Required Permissions and click on Grant Permission and click on Yes to provide admin consent to read sign in user profile.  
 ![Grant Permission](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/GrantPermssion.png)
 
@@ -93,6 +93,8 @@ The above script will do the following
 * You should see error message i.e. "Your account has been locked.Contact your support person to unlock it,then try again"   
 
 ### e. Clear Deployment   
+
+##### Note : Do not execute clear deployment of POC 1 and install deployment of POC 2 in parallel as clear deployment will remove created AD users.
 
 Run following command to clear all the resources deployed during the demo.
 
