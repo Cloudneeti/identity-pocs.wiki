@@ -76,7 +76,7 @@ You will see Microsoft login page.
 
 ![ms login](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/ms_login.png)
       
- * Enter the user credentials for Student Web application from file (deployment/output/usersScenarioTwo.txt). 
+ * Enter the user credentials for Student Web application from file (deployment/output/users.txt). 
 This will redirect to Student web application (web app) as shown in next screen shot.
 
 ![student portal](https://github.com/AvyanConsultingCorp/identity-pocs/blob/develop/Document/Images/student_portal.png)
@@ -96,6 +96,7 @@ This will redirect to Student web application (web app) as shown in next screen 
 
 ### e. Clear Deployment   
 
+##### Note : Do not execute clear deployment of POC 2 and install deployment of POC 1 in parallel as clear deployment will remove created AD users.
 Run following command to clear all the resources deployed during the demo.
 
 ```
